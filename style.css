@@ -1,0 +1,46 @@
+
+    body {
+      background-image:url('network.jpg.jpg');
+}
+   #amp {
+  font-family: Arial, sans-serif;
+  color:#FF69B4;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  background: #f5f7fa;
+background-image:url('spark.jpg');
+
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+}
+h2 {
+  margin-bottom: 20px;
+}
+input[type="text"] {
+  width: 90%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+}
+#qr {
+  margin: 20px auto;
+  width: 200px;
+  height: 200px;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-right: 10px;
+}
+button:hover {
+  background-color: #0056b3;
+}
